@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+pnpm-debug.log
+.git
+.gitignore
+README.md
+.env.local
+.env
+.next
+.vercel
+.DS_Store
+dist
+build
+.idea
+.vscode
+*.log
+.pnpm-store
