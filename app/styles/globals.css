@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+* {
+    user-select: none;
+}
+
+html,
+body {
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+}
+
